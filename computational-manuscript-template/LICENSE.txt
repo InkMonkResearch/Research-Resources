@@ -1,0 +1,15 @@
+PROPOSED PUBLIC RELEASE LICENSE -- subject to owner approval
+Copyright 2026 InkMonk Research.
+
+This work may be distributed and/or modified under the conditions of the
+LaTeX Project Public License, either version 1.3c or (at your option) any
+later version. The license is available at https://www.latex-project.org/lppl/
+
+The work consists of the manuscript's original .tex, .bib, .py, .csv, .json,
+.txt and generated figure files supplied in this package. Proposed maintenance
+status: maintained. Proposed current maintainer: InkMonk Research.
+
+The academic references are bibliographic citations to external works, not
+bundled copies of those works. This license does not imply journal affiliation
+or grant rights to third-party publications.
+Review and approve this proposed license before release.
